@@ -1,0 +1,5 @@
+{
+  // @see https://www.tailwind-variants.org/docs/getting-started#prettier-plugin-setup-optional
+  // "tailwindCSS.experimental.classRegex": [["([\"'`][^\"'`]*.*?[\"'`])", "[\"'`]([^\"'`]*).*?[\"'`]"]],
+  // "tailwindCSS.experimental.configFile": "src/app.css"
+}
