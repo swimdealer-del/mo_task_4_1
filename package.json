@@ -1,5 +1,5 @@
 {
-  "name": "project-3-1",
+  "name": "mo_task_4_1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,6 +15,7 @@
     "@react-router/serve": "7.14.0",
     "@tabler/icons-react": "^3.41.1",
     "isbot": "^5.1.36",
+    "motion": "^12.38.0",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
